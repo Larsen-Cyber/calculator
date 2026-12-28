@@ -178,7 +178,7 @@ function calculate() {
 ```
 
 ## OUTPUT
-![Calculator Output](output.png)
+<img width="1872" height="1006" alt="Screenshot 2026-12-28 172251" src="https://github.com/user-attachments/assets/1dbf1950-cfb2-450c-83c8-0a2603933509" />
 
 ## RESULT
 Thus, a JavaScript-based calculator was successfully designed and developed to perform basic arithmetic operations using HTML, CSS, and JavaScript.
